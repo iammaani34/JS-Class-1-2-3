@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 1</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+
+        html, body {
+            height: 100%;
+            width: 100%;
+            background-color: #f0f2f5;
+        }
+
+        .parent {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: auto auto auto;
+            height: 100vh;
+            gap: 15px;
+            padding: 15px;
+            overflow: auto;
+        }
+        
+        .box {
+            background-color: #fff;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+
+        /* Top Row - 4 Boxes */
+        .box-top-1 
+        { 
+            grid-area: 1 / 1 / 2 / 2; 
+            background-color: #e6f3ff; 
+            border: 2px solid #66b3ff; 
+        }
+        .box-top-2 
+        { 
+            grid-area: 1 / 2 / 2 / 3; 
+            background-color: #e6faff; 
+            border: 2px solid #99d6ff; 
+        }
+        .box-top-3 
+        { 
+            grid-area: 1 / 3 / 2 / 4; 
+            background-color: #fff8e6; 
+            border: 2px solid #ffc666; 
+        }
+        .box-top-4 
+        { 
+            grid-area: 1 / 4 / 2 / 5; 
+            background-color: #ffebe6; 
+            border: 2px solid #ff8566; 
+        }
+
+        /* Middle Row - 2 Boxes */
+        .box-mid-1 { 
+            grid-area: 2 / 1 / 3 / 4; 
+            background-color: #e6fff3; 
+            border: 2px solid #66ff99; 
+            min-height: 250px;
+        }
+        .box-mid-2 { 
+            grid-area: 2 / 4 / 3 / 5; 
+            background-color: #f3e6ff; 
+            border: 2px solid #b366ff;
+            min-height: 250px;
+        }
+
+        /* Bottom Row - 3 Boxes */
+        .box-bottom-1 
+        { 
+           grid-area: 3 / 1 / 4 / 2;
+           background-color: #f0f0f0;
+           border: 2px solid #999; 
+        }
+        .box-bottom-2 
+        { 
+           grid-area: 3 / 2 / 4 / 4; 
+           background-color: #e6f3ff; 
+           border: 2px solid #66b3ff; 
+        }
+        .box-bottom-3 
+        { 
+           grid-area: 3 / 4 / 4 / 5; 
+           background-color: #fff8e6; 
+           border: 2px solid #ffc666; 
+        }
+
+        /* Placeholder Content Styling */
+        .box h3 {
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+        .box p {
+            font-size: 1em;
+            font-weight: normal;
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="box box-top-1">
+            <!-- <h3>Avg. Contract Value</h3> -->
+        </div>
+        <div class="box box-top-2">
+            <!-- <h3>Lead Response Time</h3> -->
+        </div>
+        <div class="box box-top-3">
+            <!-- <h3>Sales Cycle Length</h3> -->
+        </div>
+        <div class="box box-top-4">
+            <!-- <h3>Sales KPI</h3> -->
+        </div>
+
+        <div class="box box-mid-1">
+            <!-- <h3>Avg. Contract Value by Region</h3> -->
+        </div>
+        <div class="box box-mid-2">
+            <!-- <h3>Top 5 Channels</h3> -->
+        </div>
+
+        <div class="box box-bottom-1">
+            <!-- <h3>Item Type</h3> -->
+        </div>
+        <div class="box box-bottom-2">
+            <!-- <h3>Sales Activity</h3> -->
+        </div>
+        <div class="box box-bottom-3">
+            <!-- <h3>Top Deals</h3> -->
+        </div>
+    </div>
+</body>
+</html>

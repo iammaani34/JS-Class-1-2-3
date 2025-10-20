@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flex & Grid Layout</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: black;
+      color: black;
+    }
+
+    /* Page Layout */
+    .container {
+      display: flex;
+      height: 100vh;
+      gap: 20px;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      background: white;
+      flex: 0 0 250px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      border-radius: 15px;
+      padding: 20px;
+    }
+
+    .sidebar div {
+      border: 1px solid black;
+      padding: 15px;
+      text-align: center;
+    }
+
+    /* Main Section */
+    .main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: white;
+      padding: 15px;
+      border-radius: 15px;
+    }
+
+    .header button {
+      padding: 10px 15px;
+      border: 1px solid black;
+      background: white;
+      cursor: pointer;
+    }
+
+    .header .circle {
+      width: 30px;
+      height: 30px;
+      background: blue;
+      border-radius: 50%;
+    }
+
+    /* Grid Area */
+    .grid {
+      background: white;
+      flex: 1;
+      border-radius: 15px;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-template-rows: auto auto auto;
+      gap: 10px;
+    }
+
+    .box1 { background: blue; }
+    .box2 { background: lime; }
+    .box3 { background: magenta; }
+    .box4 { background: yellow; }
+    .box5 { background: teal; grid-column: span 3; grid-row: span 2; }
+    .box6 { background: orange; grid-row: span 2; }
+    .box7 { background: gray; grid-row: span 1; grid-column: span 2; }
+    .box8 { background: lightblue; }
+    .box9 { background: navy; }
+
+    .grid div {
+      border: 1px solid black;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <div>Parent</div>
+      <div> 1</div>
+      <div> 2</div>
+      <div> 3</div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+      <!-- Header -->
+      <div class="header">
+        <button>Profile</button>
+        <div class="circle"></div>
+      </div>
+
+      <!-- Grid Section -->
+      <div class="grid">
+        <div class="box1"></div>
+        <div class="box2"></div>
+        <div class="box3"></div>
+        <div class="box4"></div>
+        <div class="box5"></div>
+        <div class="box6"></div>
+        <div class="box7"></div>
+        <div class="box8"></div>
+        <div class="box9"></div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

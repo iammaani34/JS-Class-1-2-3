@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    /* ===== Global Styles ===== */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f4f4f9;
+      color: #333;
+    }
+    header {
+      background: #333;
+      color: #fff;
+      padding: 1rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+    }
+
+    /* ===== Navigation Bar using Flexbox ===== */
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #444;
+    }
+    nav a {
+      color: #fff;
+      padding: 1rem;
+      text-decoration: none;
+    }
+    nav a:hover {
+      background: #555;
+    }
+
+    /* ===== About Section (Flexbox) ===== */
+    .about {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      background: #fff;
+    }
+    .about img {
+      width: 150px;
+      border-radius: 50%;
+      margin-right: 2rem;
+    }
+
+    /* ===== Portfolio Section (Grid) ===== */
+    .portfolio {
+      padding: 2rem;
+    }
+    .portfolio h2 {
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+    .project {
+      background: #fff;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .project img {
+      max-width: 100%;
+      border-radius: 5px;
+    }
+
+    /* ===== Contact Section ===== */
+    .contact {
+      padding: 2rem;
+      background: #333;
+      color: #fff;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header>
+    <h1>My Portfolio</h1>
+    <p>Web Developer | Designer | Programmer</p>
+  </header>
+
+  <!-- ===== Navigation ===== -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- ===== About Section ===== -->
+  <section id="about" class="about">
+    <img src="WhatsApp Image 2025-07-02 at 10.34.57_8e71ccff.jpg" alt="My Photo">
+    <div>
+      <h2>Abdul Rehman</h2>
+      <p>Hello! I’m a passionate web developer skilled in HTML, CSS, and JavaScript. I love building simple and clean designs.</p>
+    </div>
+  </section>
+
+  <!-- ===== Portfolio Section ===== -->
+  <section id="portfolio" class="portfolio">
+    <h2>My Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fHBvcnRmb2xpb3xlbnwwfHwwfHx8MA%3D%3D" alt="Project 1">
+        <h3>Blog Sites</h3>
+        <p>A modern blog site with categories, comments, and a smooth reading experience.</p>
+      </div>
+      <div class="project">
+        <img src="https://images.unsplash.com/photo-1453928582365-b6ad33cbcf64?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8cG9ydGZvbGlvfGVufDB8fDB8fHww" alt="Project 2">
+        <h3>E-commerce Website</h3>
+        <p>A fully responsive online shopping platform with cart and payment integration.</p>
+      </div>
+      <div class="project">
+        <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cG9ydGZvbGlvfGVufDB8fDB8fHww" alt="Project 3">
+        <h3>Personal Portfolio</h3>
+        <p>A creative personal portfolio showcasing projects and skills with animations.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact Section ===== -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>Email: iammaani31@gmail.com</p>
+    <p>Phone: +92 313 4726210</p>
+  </section>
+
+</body>
+</html>

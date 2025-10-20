@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 1</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+      color: #333;
+    }
+
+    body {
+      background-color: #f0f2f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .parent {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr); /* 3 columns */
+      grid-template-rows: auto auto; /* 2 rows */
+      gap: 15px;
+      width: 90%;
+      max-width: 1200px;
+    }
+
+    .box {
+      background-color: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    /* Individual Box Styling */
+    .box1 { background-color: #d8f7d0; }
+    .box2 { background-color: #dcd4ff; }
+    .box3 { background-color: #cde6ff; }
+    .box4 { background-color: #ffc7c2; }
+    .box5 { 
+      background-color: #ffeab8;
+      grid-row: span 2; /* THIS is the magic — makes it taller */
+    }
+
+    .box h3 {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+    }
+
+    .box p {
+      font-size: 1rem;
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+  <div class="parent">
+    <div class="box box1">
+      <h3>Free Marketing Tools</h3>
+      <p>A collection of free tools to make your social media marketing easier and more effective</p>
+    </div>
+    <div class="box box2">
+      <h3>Social Media Glossary</h3>
+      <p>A glossary of the most popular terms to help you make sense of all the social media lingo</p>
+    </div>
+    <div class="box box5">
+      <h3>Social Media Resources</h3>
+      <p>A collection of articles and interviews packed with tips, stories, and insights to level up your social media marketing game</p>
+    </div>
+    <div class="box box3">
+      <h3>Best Time to Post</h3>
+      <p>Discover the best times to post on social media to maximize your engagement</p>
+    </div>
+    <div class="box box4">
+      <h3>Social Media Marketing 101</h3>
+      <p>Your go-to guide for mastering the basics of social media and beyond</p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Portfolio • Tailwind CSS</title>
+  <!-- Tailwind CSS via CDN (no build step) -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  
+  <!-- Optional: clean, readable font (pure CSS) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style type="text/tailwindcss">
+    :root { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; }
+  </style>
+</head>
+<body class="bg-neutral-950 text-neutral-100 antialiased">
+  <!-- Header / Nav (Flexbox) -->
+  <header class="sticky top-0 backdrop-blur supports-[backdrop-filter]:bg-neutral-950/70 z-50 border-b border-neutral-800">
+    <nav class="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-2">
+        <span class="inline-block h-8 w-8 rounded-xl bg-gradient-to-br from-cyan-400 to-blue-600"></span>
+        <span class="font-semibold tracking-tight">Your Name</span>
+      </a>
+      <ul class="hidden sm:flex items-center gap-6 text-sm">
+        <li><a class="hover:text-cyan-300" href="#about">About</a></li>
+        <li><a class="hover:text-cyan-300" href="#skills">Skills</a></li>
+        <li><a class="hover:text-cyan-300" href="#projects">Projects</a></li>
+        <li><a class="hover:text-cyan-300" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="home" class="mx-auto max-w-6xl px-4">
+    <!-- Hero (Grid on md+) -->
+    <section class="py-16 md:py-24 grid gap-10 md:grid-cols-2 md:items-center">
+      <div class="space-y-6">
+        <p class="text-cyan-300 text-sm font-semibold tracking-widest uppercase">Hello, I'm</p>
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">A Front‑End Developer
+          <span class="block text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-blue-500 to-indigo-500">who ships clean UI.</span>
+        </h1>
+        <p class="text-neutral-300 max-w-prose">I design and build fast, accessible websites using HTML & Tailwind CSS. This is a minimal portfolio template—customize the text, swap images, and you’re good to go.</p>
+        <div class="flex flex-wrap gap-3">
+          <a href="#projects" class="px-5 py-2.5 rounded-2xl bg-cyan-500/90 hover:bg-cyan-400 font-semibold">View Projects</a>
+          <a href="#contact" class="px-5 py-2.5 rounded-2xl border border-neutral-700 hover:border-neutral-600">Contact Me</a>
+        </div>
+      </div>
+      <div class="max-md:order-first">
+        <div class="aspect-[4/3] rounded-3xl border border-neutral-800 bg-gradient-to-br from-neutral-900 to-neutral-800 grid place-items-center">
+          <div class="h-24 w-24 rounded-full bg-gradient-to-br from-cyan-400 to-blue-600"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About (Flex for layout inside card) -->
+    <section id="about" class="py-12">
+      <div class="rounded-3xl border border-neutral-800 p-6 md:p-10 bg-neutral-900/30">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+          <div class="max-w-2xl">
+            <h2 class="text-2xl font-bold mb-3">About Me</h2>
+            <p class="text-neutral-300">I love building crisp interfaces with semantic HTML and utility-first CSS. My focus is on responsive design, performance, and delightful micro‑interactions—without heavy JavaScript.</p>
+          </div>
+          <div class="flex gap-4">
+            <a href="#" class="px-4 py-2 rounded-xl border border-neutral-700 hover:border-neutral-600">Download CV</a>
+            <a href="#contact" class="px-4 py-2 rounded-xl bg-neutral-800 hover:bg-neutral-700">Hire Me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills (Responsive Grid + Flex chips) -->
+    <section id="skills" class="py-12">
+      <h2 class="text-2xl font-bold mb-6">Skills</h2>
+      <div class="grid gap-6 md:grid-cols-3">
+        <div class="rounded-2xl border border-neutral-800 p-6">
+          <h3 class="font-semibold mb-3">Core</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-full bg-neutral-800">HTML5</span>
+            <span class="px-3 py-1 rounded-full bg-neutral-800">CSS3</span>
+            <span class="px-3 py-1 rounded-full bg-neutral-800">Tailwind CSS</span>
+            <span class="px-3 py-1 rounded-full bg-neutral-800">Responsive Design</span>
+          </div>
+        </div>
+        <div class="rounded-2xl border border-neutral-800 p-6">
+          <h3 class="font-semibold mb-3">UI/UX</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-full bg-neutral-800">Accessibility (a11y)</span>
+            <span class="px-3 py-1 rounded-full bg-neutral-800">Design Systems</span>
+            <span class="px-3 py-1 rounded-full bg-neutral-800">Prototyping</span>
+          </div>
+        </div>
+        <div class="rounded-2xl border border-neutral-800 p-6">
+          <h3 class="font-semibold mb-3">Tooling</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-full bg-neutral-800">Git</span>
+            <span class="px-3 py-1 rounded-full bg-neutral-800">Figma</span>
+            <span class="px-3 py-1 rounded-full bg-neutral-800">Vite</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects (Grid) -->
+    <section id="projects" class="py-12">
+      <h2 class="text-2xl font-bold mb-6">Projects</h2>
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <!-- Card 1 -->
+        <article class="group rounded-2xl border border-neutral-800 overflow-hidden bg-neutral-900/30">
+          <div class="aspect-video bg-neutral-800"></div>
+          <div class="p-5 space-y-2">
+            <h3 class="font-semibold group-hover:text-cyan-300">Landing Page UI</h3>
+            <p class="text-sm text-neutral-300">A clean, responsive landing page built with Tailwind grids and flexbox.</p>
+            <div class="flex items-center gap-3 text-xs text-neutral-400">
+              <span class="px-2 py-1 rounded-full bg-neutral-800">HTML</span>
+              <span class="px-2 py-1 rounded-full bg-neutral-800">Tailwind</span>
+            </div>
+          </div>
+        </article>
+        <!-- Card 2 -->
+        <article class="group rounded-2xl border border-neutral-800 overflow-hidden bg-neutral-900/30">
+          <div class="aspect-video bg-neutral-800"></div>
+          <div class="p-5 space-y-2">
+            <h3 class="font-semibold group-hover:text-cyan-300">Portfolio Template</h3>
+            <p class="text-sm text-neutral-300">This very template—compact, fast, and easy to customize.</p>
+            <div class="flex items-center gap-3 text-xs text-neutral-400">
+              <span class="px-2 py-1 rounded-full bg-neutral-800">CSS</span>
+              <span class="px-2 py-1 rounded-full bg-neutral-800">Responsive</span>
+            </div>
+          </div>
+        </article>
+        <!-- Card 3 -->
+        <article class="group rounded-2xl border border-neutral-800 overflow-hidden bg-neutral-900/30">
+          <div class="aspect-video bg-neutral-800"></div>
+          <div class="p-5 space-y-2">
+            <h3 class="font-semibold group-hover:text-cyan-300">Dashboard Layout</h3>
+            <p class="text-sm text-neutral-300">A grid‑first dashboard layout with flexible cards.</p>
+            <div class="flex items-center gap-3 text-xs text-neutral-400">
+              <span class="px-2 py-1 rounded-full bg-neutral-800">Grid</span>
+              <span class="px-2 py-1 rounded-full bg-neutral-800">Flex</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact (Grid form) -->
+    <section id="contact" class="py-12">
+      <h2 class="text-2xl font-bold mb-6">Contact</h2>
+      <div class="grid gap-6 md:grid-cols-5">
+        <div class="md:col-span-2 rounded-2xl border border-neutral-800 p-6">
+          <h3 class="font-semibold mb-2">Let’s work together</h3>
+          <p class="text-neutral-300">Have a project in mind? Send a message and I’ll get back to you.</p>
+        </div>
+        <form class="md:col-span-3 rounded-2xl border border-neutral-800 p-6 grid gap-4" action="#" method="post">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <label class="grid gap-2 text-sm">
+              <span>Name</span>
+              <input class="px-3 py-2 rounded-xl bg-neutral-900 border border-neutral-800 focus:outline-none focus:ring-2 focus:ring-cyan-500" type="text" placeholder="Your name" />
+            </label>
+            <label class="grid gap-2 text-sm">
+              <span>Email</span>
+              <input class="px-3 py-2 rounded-xl bg-neutral-900 border border-neutral-800 focus:outline-none focus:ring-2 focus:ring-cyan-500" type="email" placeholder="you@example.com" />
+            </label>
+          </div>
+          <label class="grid gap-2 text-sm">
+            <span>Message</span>
+            <textarea class="min-h-[120px] px-3 py-2 rounded-xl bg-neutral-900 border border-neutral-800 focus:outline-none focus:ring-2 focus:ring-cyan-500" placeholder="Tell me about your project..."></textarea>
+          </label>
+          <div class="flex justify-end">
+            <button class="px-5 py-2.5 rounded-2xl bg-cyan-500/90 hover:bg-cyan-400 font-semibold" type="submit">Send</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (Flex center) -->
+  <footer class="mt-16 border-t border-neutral-800">
+    <div class="mx-auto max-w-6xl px-4 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-sm text-neutral-400">© <span id="year">2025</span> Your Name. All rights reserved.</p>
+      <div class="flex items-center gap-4 text-sm">
+        <a href="#" class="hover:text-cyan-300">Twitter</a>
+        <a href="#" class="hover:text-cyan-300">GitHub</a>
+        <a href="#" class="hover:text-cyan-300">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

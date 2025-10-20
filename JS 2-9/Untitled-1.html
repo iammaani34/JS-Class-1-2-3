@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS 1st Task</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+
+        .login-container {
+            display: flex;
+            width: 900px;
+            height: 600px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .illustration-section {
+            flex: 1;
+            background-color: #d8e8e6;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .illustration-section img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .illustration-section h2 {
+            margin-top: 20px;
+            font-size: 24px;
+            color: #555;
+        }
+
+        .illustration-section p {
+            font-size: 14px;
+            color: #777;
+            margin: 10px 0;
+            padding: 0 20px;
+        }
+
+        .form-section {
+            flex: 1;
+            background-color: #ffffff;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .form-section .logo {
+            font-family: 'Georgia', serif;
+            font-size: 30px;
+            font-weight: bold;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        .form-section h1 {
+            color: #333;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        .form-section form {
+            width: 100%;
+            max-width: 300px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .form-section .form-group {
+            position: relative;
+        }
+
+        .form-section label {
+            display: block;
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 5px;
+        }
+
+        .form-section input[type="text"],
+        .form-section input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        .form-section .btn-login {
+            padding: 10px;
+            background-color: #6a6a6a;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .form-section .btn-login:hover {
+            background-color: #555;
+        }
+
+        .form-section .forgot-password {
+            align-self: flex-end;
+            font-size: 12px;
+            color: #aaa;
+            text-decoration: none;
+            margin-top: -10px;
+            margin-bottom: 10px;
+        }
+
+        .form-section .divider {
+            text-align: center;
+            margin: 20px 0;
+            color: #ccc;
+            position: relative;
+        }
+
+        .form-section .divider::before,
+        .form-section .divider::after {
+            content: "";
+            position: absolute;
+            top: 50%;
+            width: 40%;
+            height: 1px;
+            background-color: #ccc;
+        }
+
+        .form-section .divider::before {
+            left: 0;
+        }
+
+        .form-section .divider::after {
+            right: 0;
+        }
+
+        .form-section .google-login {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            text-decoration: none;
+            color: #333;
+            font-size: 14px;
+        }
+
+        .form-section .google-login img {
+            width: 20px;
+            margin-right: 10px;
+        }
+
+        .form-section .create-account {
+            margin-top: 20px;
+            font-size: 14px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <div class="illustration-section">
+            <img src="pgp.jpg" alt="DEV VALLEY SOFTWARE HOUSE">
+            <h2>1st Class</h2>
+            <p>ABDUL REHMAN</p>
+        </div>
+        <div class="form-section">
+            <div class="logo">Dev Valley House</div>
+            <h1>Welcome to Dev Valley</h1>
+            <form>
+                <div class="form-group">
+                    <label for="email">Users name or Email</label>
+                    <input type="text" id="email" placeholder="ABDUL REHMAN">
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" value="********">
+                </div>
+                <a href="#" class="forgot-password">Forgot password?</a>
+                <button type="submit" class="btn-login">Sign In</button>
+            </form>
+            <div class="divider">or</div>
+            <a href="#" class="google-login">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Logo_of_Google_G_suite.svg" alt="Google Logo">
+                Sign in with Google
+            </a>
+            <div class="create-account">
+                New Lovebirds? <a href="#">Create Account</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wireframe with TailwindCSS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 min-h-screen flex items-center justify-center p-6">
+
+  <!-- Container -->
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6 w-full max-w-7xl">
+
+    <!-- Left Card -->
+    <div class="border border-gray-500 rounded-xl p-4 space-y-4">
+      
+      <!-- Top row -->
+      <div class="flex space-x-4">
+        <div class="w-20 h-20 rounded-full border border-gray-500">
+          <img class="w-[100%] h-[100%] object-center rounded-[10px]" src="data:image/jpeg;base64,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" alt="">  
+        </div>
+        <div class="flex-1 h-20 border border-gray-500 rounded-lg"></div>
+      </div>
+
+      <!-- Big block -->
+      <div class="h-56 border border-gray-500 rounded-lg">
+        <img class="w-[100%] h-[100%] object-center rounded-[10px]" src="https://flowbite.s3.amazonaws.com/docs/gallery/square/image-3.jpg" alt="">
+      </div>
+
+      <!-- Bottom row -->
+      <div class="flex justify-between">
+        <div class="w-20 h-8 border border-gray-500 rounded-lg">
+           <button class="w-full h-full bg-gray-500 text-white rounded-lg">Verify</button>
+        </div>
+        <div class="w-20 h-8 border border-gray-500 rounded-lg">
+            <button class="w-full h-full bg-gray-500 text-white rounded-lg">Button</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Middle Card -->
+    <div class="border border-gray-500 rounded-xl p-4 space-y-4">
+      
+      <!-- Big top block -->
+      <div class="h-72 border border-gray-500 rounded-lg"></div>
+
+      <!-- Bottom section -->
+      <div class="space-y-3">
+        <div class="h-20 border border-gray-500 rounded-lg"></div>
+        <div class="flex justify-end">
+          <div class="w-20 h-8 border border-gray-500 rounded-lg"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Card -->
+    <div class="border border-gray-500 rounded-xl p-4 space-y-4">
+      
+      <!-- Big top block -->
+      <div class="h-72 border border-gray-500 rounded-lg"></div>
+
+      <!-- Bottom section -->
+      <div class="space-y-3">
+        <div class="h-20 border border-gray-500 rounded-lg"></div>
+        <div class="flex justify-end">
+          <div class="w-20 h-8 border border-gray-500 rounded-lg"></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
